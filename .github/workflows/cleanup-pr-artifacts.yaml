@@ -12,7 +12,7 @@ on:
 
 jobs:
   cleanup:
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-cleanup-pr-artifacts.yaml@15bb803fd72658fda50120f8a566d5594061e6ee # v1.2.0
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-cleanup-pr-artifacts.yaml@02b5f6aff1b8a6d5e3321342b0e596a724b7ef2e # v1.4.2
     with:
       runs-on: ubuntu-latest
       packages: machinery-catalog-publisher,machinery-catalog-publisher-kustomize
